@@ -2,8 +2,8 @@ This is a page to collect scripts and projects that can be installed with `bbin`
 
 ## Developer Tools
 
-- [babashka/neil](https://github.com/babashka/neil) - A CLI to add common aliases and features to deps.edn-based projects.
-- [rads/deps-infer](https://github.com/rads/deps-infer) - Infer tools.deps coordinates from a lib name, a partial set of coordinates, or both
+- [babashka/neil](https://github.com/babashka/neil) - A CLI to add common aliases and features to `deps.edn`-based projects.
+- [rads/deps-infer](https://github.com/rads/deps-infer) - Infer `tools.deps` coordinates from a lib name, a partial set of coordinates, or both
 - [rads/watch](https://github.com/rads/watch) - Run arbitrary commands when files change
 
 ## HTTP
