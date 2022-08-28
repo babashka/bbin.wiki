@@ -1,6 +1,6 @@
 **This is a page to collect scripts and projects that can be installed with `bbin`.**
 
-Each tool can be installed by copy-pasting the lib name into the `bbin install` command:
+Each CLI tool can be installed by copy-pasting the lib name into the `bbin install` command:
 ```
 bbin install io.github.babashka/neil
 ```
