@@ -7,10 +7,10 @@ bbin install io.github.babashka/neil
 
 ## Developer Tools
 
-- [**io.github.babashka/neil](https://github.com/babashka/neil**) - A CLI to add common aliases and features to `deps.edn`-based projects.
-- [**io.github.rads/deps-info](https://github.com/rads/deps-info**) - Functions to get info about `tools.deps` coordinates
-- [**io.github.rads/portal-cli](https://github.com/rads/portal-cli**) - Open [Portal](https://github.com/djblue/portal) windows from the command-line
-- [**io.github.rads/watch](https://github.com/rads/watch**) - Run arbitrary commands when files change
+- [**io.github.babashka/neil**](https://github.com/babashka/neil) - A CLI to add common aliases and features to `deps.edn`-based projects.
+- [**io.github.rads/deps-info**](https://github.com/rads/deps-info) - Functions to get info about `tools.deps` coordinates
+- [**io.github.rads/portal-cli**](https://github.com/rads/portal-cli) - Open [Portal](https://github.com/djblue/portal) windows from the command-line
+- [**io.github.rads/watch**](https://github.com/rads/watch) - Run arbitrary commands when files change
 
 ## HTTP
 
