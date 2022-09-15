@@ -11,6 +11,7 @@ bbin install io.github.babashka/neil
 - [**io.github.rads/deps-info**](https://github.com/rads/deps-info) - Functions to get info about `tools.deps` coordinates
 - [**io.github.rads/portal-cli**](https://github.com/rads/portal-cli) - Open [Portal](https://github.com/djblue/portal) windows from the command-line
 - [**io.github.rads/watch**](https://github.com/rads/watch) - Run arbitrary commands when files change
+- [**https://raw.githubusercontent.com/borkdude/tools/main/antq.clj**](https://github.com/borkdude/tools/blob/main/antq.clj) - A CLI for [`antq`](https://github.com/liquidz/antq)
 
 ## HTTP
 
