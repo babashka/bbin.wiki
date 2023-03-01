@@ -13,6 +13,7 @@ bbin install io.github.babashka/neil
 - [**io.github.rads/watch**](https://github.com/rads/watch) - Run arbitrary commands when files change
 - [tools](https://github.com/borkdude/tools) - misc. tools installable with bbin
 - [chr](https://github.com/ThaddeusJiang/chr): commands history report for terminal users
+- https://github.com/teodorlu/bb-scripts - Collection of bb scripts
 
 ## HTTP
 
@@ -21,3 +22,8 @@ bbin install io.github.babashka/neil
 ## Static Site Generators
 
 - [**io.github.borkdude/quickblog**](https://github.com/borkdude/quickblog) - Light-weight static blog engine for Clojure and babashka
+
+## Other
+
+- https://github.com/logseq/bb-tasks#clis - Developer tools for Logseq
+- https://github.com/nextjournal/garden-cli - CLI for Clerk Garden
